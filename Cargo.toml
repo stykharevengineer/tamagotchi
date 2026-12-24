@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["pet_core", "pet_app"]

@@ -1,0 +1,10 @@
+# Výstup prekladu
+target/
+
+# Uložený stav zvieratka (vytvára ho program)
+pet.json
+
+# Súbory systému a editorov
+.DS_Store
+.idea/
+.vscode/
