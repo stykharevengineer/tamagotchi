@@ -6,3 +6,5 @@ description = "Tamagoči v termináli"
 
 [dependencies]
 pet_core = { path = "../pet_core" }
+ratatui = "0.30.2"
+tokio = { version = "1.55.0", features = ["macros", "rt-multi-thread", "sync", "time"] }
