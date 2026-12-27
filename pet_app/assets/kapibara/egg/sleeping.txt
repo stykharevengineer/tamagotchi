@@ -1,55 +1,215 @@
 
-                %%
-           #####%%#
-         ############
-        ####-#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=        ZZZ
+               @@@h@@@h@@@c@=        Z
+              Dc@chh@hhh@hcc@D      ZZZ
+             DccccccccccccccccD   ZZZ
+             DcDccDccccccDccDcD    Z
+            @cccDDccssssccDDccc= ZZZZ
+            @ccccccsksskscccccc=  Z
+            @ccccccsssssscccccc= ZZZ
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
 ---
-                 z
-                %%
-           #####%%#
-         ############
-        ####-#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+
+                  @@@@@@@=          ZZZ
+                @@@@@@@@@@@=         Z
+               @@@h@@@h@@@c@=       ZZZ
+              Dc@chh@hhh@hcc@D     ZZZ
+             DccccccccccccccccD     Z
+             DcDccDccccccDccDcD   ZZZZ
+            @cccDDccssssccDDccc=   Z
+            @ccccccsksskscccccc=  ZZZ
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
 ---
-               z Z
-                %%
-           #####%%#
-         ############
-        ####-#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=      ZZZ
+              Dc@chh@hhh@hcc@D      Z
+             DccccccccccccccccD   ZZZZ
+             DcDccDccccccDccDcD    Z
+            @cccDDccssssccDDccc=  ZZZ
+            @ccccccsksskscccccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
 ---
-             z Z z
-                %%
-           #####%%#
-         ############
-        ####-#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=        ZZZ
+               @@@h@@@h@@@c@=        Z
+              Dc@chh@hhh@hcc@D     ZZZZ
+             DccccccccccccccccD     Z
+             DcDccDccccccDccDcD    ZZZ
+            @cccDDccssssccDDccc= ZZZ
+            @ccccccsksskscccccc=  Z
+            @ccccccsssssscccccc= ZZZ
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                  @@@@@@@=          ZZZ
+                @@@@@@@@@@@=         Z
+               @@@h@@@h@@@c@=      ZZZZ
+              Dc@chh@hhh@hcc@D      Z
+             DccccccccccccccccD    ZZZ
+             DcDccDccccccDccDcD   ZZZ
+            @cccDDccssssccDDccc=   Z
+            @ccccccsksskscccccc=  ZZZ
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=        ZZZ
+               @@@h@@@h@@@c@=        Z
+              Dc@chh@hhh@hcc@D      ZZZ
+             DccccccccccccccccD   ZZZ
+             DcDccDccccccDccDcD    Z
+            @cccDDccssssccDDccc=  ZZZ
+            @ccccccsksskscccccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                  @@@@@@@=          ZZZ
+                @@@@@@@@@@@=         Z
+               @@@h@@@h@@@c@=       ZZZ
+              Dc@chh@hhh@hcc@D     ZZZ
+             DccccccccccccccccD     Z
+             DcDccDccccccDccDcD    ZZZ
+            @cccDDccssssccDDccc= ZZZ
+            @ccccccsksskscccccc=  Z
+            @ccccccsssssscccccc= ZZZ
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=      ZZZ
+              Dc@chh@hhh@hcc@D      Z
+             DccccccccccccccccD    ZZZ
+             DcDccDccccccDccDcD   ZZZ
+            @cccDDccssssccDDccc=   Z
+            @ccccccsksskscccccc=  ZZZ
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==

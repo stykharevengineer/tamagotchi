@@ -4,7 +4,7 @@ use serde::{Deserialize, Serialize};
 pub enum Species {
     #[default]
     Capybara,
-    Stitch,
+    Owlet,
     Meerkat,
     Otter,
 }
@@ -12,7 +12,7 @@ pub enum Species {
 impl Species {
     pub const ALL: [Species; 4] = [
         Species::Capybara,
-        Species::Stitch,
+        Species::Owlet,
         Species::Meerkat,
         Species::Otter,
     ];
@@ -20,14 +20,14 @@ impl Species {
     pub fn name(self) -> &'static str {
         match self {
             Species::Capybara => "Kapibara",
-            Species::Stitch => "Stitch",
+            Species::Owlet => "Sovíča",
             Species::Meerkat => "Surikat",
             Species::Otter => "Vydra",
         }
     }
 
     pub fn is_available(self) -> bool {
-        self == Species::Capybara
+        matches!(self, Species::Capybara | Species::Owlet)
     }
 }
 
@@ -36,9 +36,10 @@ mod tests {
     use super::*;
 
     #[test]
-    fn only_capybara_is_available() {
-        for species in Species::ALL {
-            assert_eq!(species.is_available(), species == Species::Capybara);
-        }
+    fn only_finished_pets_are_available() {
+        assert!(Species::Capybara.is_available());
+        assert!(Species::Owlet.is_available());
+        assert!(!Species::Meerkat.is_available());
+        assert!(!Species::Otter.is_available());
     }
 }

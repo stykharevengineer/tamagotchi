@@ -1,55 +1,215 @@
 
-                %%
-           #####%%#
-         ############
-        ####o#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=
+              Dc@chh@hhh@hcc@D
+             DcDDDDccccccDDDDcD
+             DcD@DDccccccD@DDcD
+            @ccDDDDcsssscDDDDcc=
+            @cccDDcsksskscDDccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
 ---
 
-                %%
-           #####%%#
-         ############
-        ####o#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+                 @@@@@@@=
+               @@@@@@@@@@@=
+              @@@h@@@h@@@c@=
+             Dc@chh@hhh@hcc@D
+            DcDDDDccccccDDDDcD
+            DcD@DDccccccD@DDcD
+           @ccDDDDcsssscDDDDcc=
+           @cccDDcsksskscDDccc=
+           @ccccccsssssscccccc=
+           @c@ccc@skk@ksc@ccc@=
+           @@@@c@@@s@@@s@@@c@@=
+           @@@@@@@@@@@@@@@@cc@=
+           @@@@@@@@@@@@@@@@cc@=
+           @@@cc@@@@@@@@@@@cc@=
+           =@cccc@@@@@@@@@@@@==
+            @cccc@@@@@@@@cc@@=
+            =@cc@@@@@@@@cccc==
+             =@@@@@cc@@@ccc==
+              =@@@@cc@@@@c==
+               =@@@cc@@@@==
+                ===@@@====
+                    ==
 ---
 
-                %%
-           #####%%#
-         ############
-        ####o#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+                 @@@@@@@=
+               @@@@@@@@@@@=
+              @@@h@@@h@@@c@=
+             Dc@chh@hhh@hcc@D
+            DcDDDDccccccDDDDcD
+            Dc@DDDcccccc@DDDcD
+           @ccDDDDcsssscDDDDcc=
+           @cccDDcsksskscDDccc=
+           @ccccccsssssscccccc=
+           @c@ccc@skk@ksc@ccc@=
+           @@@@c@@@s@@@s@@@c@@=
+           @@@@@@@@@@@@@@@@cc@=
+           @@@@@@@@@@@@@@@@cc@=
+           @@@cc@@@@@@@@@@@cc@=
+           =@cccc@@@@@@@@@@@@==
+            @cccc@@@@@@@@cc@@=
+            =@cc@@@@@@@@cccc==
+             =@@@@@cc@@@ccc==
+              =@@@@cc@@@@c==
+               =@@@cc@@@@==
+                ===@@@====
+                    ==
 ---
 
-                %%
-           #####%%#
-         ############
-        ####-#########
-       %%#############
-       %%#############
-       @##@@##@@##@@##@
-       @@@@@@@@@@@@@@@@
-       @@@:@@@@@@:@@@@@
-       @@@@@@@:@@@@@:@@
-        @@@@@@@@@@@@@@
-          @@@@@@@@@@
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=
+              Dc@chh@hhh@hcc@D
+             DcDDDDccccccDDDDcD
+             Dc@DDDcccccc@DDDcD
+            @ccDDDDcsssscDDDDcc=
+            @cccDDcsksskscDDccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=
+              Dc@chh@hhh@hcc@D
+             DccccccccccccccccD
+             DcDccDccccccDccDcD
+            @cccDDccssssccDDccc=
+            @ccccccsksskscccccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==
+---
+
+
+
+
+                   @@@@@@@=
+                 @@@@@@@@@@@=
+                @@@h@@@h@@@c@=
+               Dc@chh@hhh@hcc@D
+              DcDDDDccccccDDDDcD
+              DcDD@DccccccDD@DcD
+             @ccDDDDcsssscDDDDcc=
+             @cccDDcsksskscDDccc=
+             @ccccccsssssscccccc=
+             @c@ccc@skk@ksc@ccc@=
+             @@@@c@@@s@@@s@@@c@@=
+             @@@@@@@@@@@@@@@@cc@=
+             @@@@@@@@@@@@@@@@cc@=
+             @@@cc@@@@@@@@@@@cc@=
+             =@cccc@@@@@@@@@@@@==
+              @cccc@@@@@@@@cc@@=
+              =@cc@@@@@@@@cccc==
+               =@@@@@cc@@@ccc==
+                =@@@@cc@@@@c==
+                 =@@@cc@@@@==
+                  ===@@@====
+                      ==
+---
+
+
+
+
+                   @@@@@@@=
+                 @@@@@@@@@@@=
+                @@@h@@@h@@@c@=
+               Dc@chh@hhh@hcc@D
+              DcDDDDccccccDDDDcD
+              DcDD@DccccccDD@DcD
+             @ccDDDDcsssscDDDDcc=
+             @cccDDcsksskscDDccc=
+             @ccccccsssssscccccc=
+             @c@ccc@skk@ksc@ccc@=
+             @@@@c@@@s@@@s@@@c@@=
+             @@@@@@@@@@@@@@@@cc@=
+             @@@@@@@@@@@@@@@@cc@=
+             @@@cc@@@@@@@@@@@cc@=
+             =@cccc@@@@@@@@@@@@==
+              @cccc@@@@@@@@cc@@=
+              =@cc@@@@@@@@cccc==
+               =@@@@@cc@@@ccc==
+                =@@@@cc@@@@c==
+                 =@@@cc@@@@==
+                  ===@@@====
+                      ==
+---
+
+
+
+
+                  @@@@@@@=
+                @@@@@@@@@@@=
+               @@@h@@@h@@@c@=
+              Dc@chh@hhh@hcc@D
+             DcDDDDccccccDDDDcD
+             DcD@DDccccccD@DDcD
+            @ccDDDDcsssscDDDDcc=
+            @cccDDcsksskscDDccc=
+            @ccccccsssssscccccc=
+            @c@ccc@skk@ksc@ccc@=
+            @@@@c@@@s@@@s@@@c@@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@@@@@@@@@@@@@@cc@=
+            @@@cc@@@@@@@@@@@cc@=
+            =@cccc@@@@@@@@@@@@==
+             @cccc@@@@@@@@cc@@=
+             =@cc@@@@@@@@cccc==
+              =@@@@@cc@@@ccc==
+               =@@@@cc@@@@c==
+                =@@@cc@@@@==
+                 ===@@@====
+                     ==

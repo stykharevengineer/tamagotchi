@@ -28,8 +28,8 @@ pub fn draw(frame: &mut Frame, app: &App, art: &Art) {
     let border = Block::bordered()
         .border_type(BorderType::Rounded)
         .border_style(BORDER)
-        .title(neon(TITLE, app.frame).centered())
-        .title_bottom(neon(SIGNATURE, app.frame).italic().right_aligned());
+        .title(neon(TITLE, app.frame / 2).centered())
+        .title_bottom(neon(SIGNATURE, app.frame / 2).italic().right_aligned());
     let inside = border.inner(frame.area());
     frame.render_widget(border, frame.area());
 

@@ -69,7 +69,11 @@ pub fn draw_naming(
     let image = art.picture(species, Stage::Egg, happy, step);
     picture::draw(frame, top, title, image);
 
-    let cursor = if step.is_multiple_of(2) { "█" } else { " " };
+    let cursor = if (step / 2).is_multiple_of(2) {
+        "█"
+    } else {
+        " "
+    };
     let text = Line::from(format!("{name}{cursor}"))
         .yellow()
         .bold()

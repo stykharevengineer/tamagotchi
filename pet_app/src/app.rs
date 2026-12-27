@@ -121,9 +121,18 @@ mod tests {
     fn unavailable_pet_cannot_be_chosen() {
         let mut app = App::new(None);
 
-        press(&mut app, &[KeyCode::Down, KeyCode::Enter]);
+        press(&mut app, &[KeyCode::Down, KeyCode::Down, KeyCode::Enter]);
 
         assert!(matches!(app.screen, Screen::Menu(_)));
+    }
+
+    #[test]
+    fn owlet_can_be_chosen() {
+        let mut app = App::new(None);
+
+        press(&mut app, &[KeyCode::Down, KeyCode::Enter]);
+
+        assert!(matches!(app.screen, Screen::Naming(Species::Owlet, _)));
     }
 
     #[test]

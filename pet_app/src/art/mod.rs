@@ -6,7 +6,7 @@ use std::path::Path;
 use pet_core::{Look, Species, Stage};
 
 pub const PICTURE_WIDTH: usize = 44;
-pub const PICTURE_HEIGHT: usize = 13;
+pub const PICTURE_HEIGHT: usize = 26;
 
 const FRAME_SEPARATOR: &str = "---\n";
 const STAGES: [Stage; 3] = [Stage::Egg, Stage::Baby, Stage::Adult];
@@ -87,7 +87,7 @@ fn read_file(path: &Path) -> io::Result<String> {
 fn file_name(species: Species, stage: Stage, scene: Scene) -> String {
     let species = match species {
         Species::Capybara => "kapibara",
-        Species::Stitch => "stitch",
+        Species::Owlet => "sovica",
         Species::Meerkat => "surikat",
         Species::Otter => "vydra",
     };
@@ -113,7 +113,7 @@ mod tests {
     use super::*;
 
     #[test]
-    fn all_pictures_have_the_same_height() {
+    fn all_pictures_have_the_right_height() {
         let art = Art::load(Path::new("assets")).unwrap();
 
         assert_eq!(art.unknown.lines().count(), PICTURE_HEIGHT);

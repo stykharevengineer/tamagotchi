@@ -1,0 +1,215 @@
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W      ####      W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+               ..GG@gGGG....GG@gGGG..
+              ...G@gGGGG....G@gGGGG...
+              ...GGGGGGG....GGGGGGG...
+        WzJJJJ.J..GGGGG......GGGGG..J.J
+        WzJJJJJJj.......yyyy.......jJJJJ
+   L   WWzJJJJJJJj......yRRy......jJJJJJJJ
+  RRR  WWzJJJJJJJJjjjj...yy...jjjjJJJJJJJJ
+  R@R     JJJJJJJzJJjjj......jjjJJzJJJJJJJ
+  RRR      JJJJJJJJJJJjj....jjJJJJJJJJJJJJ
+                JJJJJJJjj..jjJJJJJJJzzzzzz
+                 JJJJJJJjjjjJJJJJJJ WW  WW
+                  jjjJJJJzJJJJJjjj
+                   JJJJJJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W      ####      W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+               ..GG@gGGG....GG@gGGG..
+              ...G@gGGGG....G@gGGGG...
+            L ...GGGGGGG....GGGGGGG...
+        WzJRRR.J..GGGGG......GGGGG..J.J
+        WzJR@RJJj.......yyyy.......jJJJJ
+       WWzJRRRJJJj......yRRy......jJJJJJJJ
+       WWzJJJJJJJJjjjj...yy...jjjjJJJJJJJJ
+          JJJJJJJzJJjjj......jjjJJzJJJJJJJ
+           JJJJJJJJJJJjj....jjJJJJJJJJJJJJ
+                JJJJJJJjj..jjJJJJJJJzzzzzz
+                 JJJJJJJjjjjJJJJJJJ WW  WW
+                  jjjJJJJzJJJJJjjj
+                   JJJJJJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W      ####      W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+               ..GG@gGGG....GG@gGGG..
+              ...G@gGGGG....G@gGGGG...
+              ...GGGGGGG....GGGGGGG...
+        WzJJJJ.J..GGGGG......GGGGG..J.J
+        WzJJJJJJj.......yyyy.......jJJJJ
+       WWzJJJJJJJj....L.yRRy......jJJJJJJJ
+       WWzJJJJJJJJjjjRRR.yy...jjjjJJJJJJJJ
+          JJJJJJJzJJjR@R.....jjjJJzJJJJJJJ
+           JJJJJJJJJJRRR....jjJJJJJJJJJJJJ
+                JJJJJJJjj..jjJJJJJJJzzzzzz
+                 JJJJJJJjjjjJJJJJJJ WW  WW
+                  jjjJJJJzJJJJJjjj
+                   JJJJJJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W     ######     W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WW##.....######.....##WW
+               #........####........#
+              #GGGGGGGGGGGGGGGGGGGGGG#
+              #..GGG@gGG....GGG@gGG..#
+             J...GG@gGGG....GG@gGGG...J
+            JJ...GGGGGGG....GGGGGGG...JJ
+           JJJ.J..GGGGG......GGGGG..J.JJJ
+          JJJJJJj........yy........jJJJJJJ
+         JJJJJJJJj......yyyy......jJJJJJJJJ
+         JJJJJJJJJjjjj...yy...jjjjJJJJJJJJJ
+         JJJJJJJJzJJjRj......jjjJJzJJJJJJJJ
+         zzzzzz JJJJJJjj....RjJJJJJJ zzzzzz
+         WWW WW  JjjjJJRj..jjJJjjjJ  WW WWW
+                  JJJJJJjjjjJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W      ####      W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+               ..GGG@gGG....GGG@gGG..
+              ...GG@gGGG....GG@gGGG...
+              ...GGGGGGG....GGGGGGG...
+             J.J..GGGGG......GGGGG..J.J
+            JJJJj.......yyyy.......jJJJJ
+          JJJJJJJj......yRRy......jJJJJJJJ
+          JJJJJJJJjjjj...yy...jjjjJJJJJJJJ
+          JJJJJJJzJJjjR......jjjJJzJJJJJJJ
+          JJJJJJJJJJJJjj....jRJJJJJJJJJJJJ
+          zzzzzzJJJJJJJjR..jjJJJJJJJzzzzzz
+          WW  WW JJJJJJJjjjjJJJJJJJ WW  WW
+                  jjjJJJJzJJJJJjjj
+                   JJJJJJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W     ######     W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WW##.....######.....##WW
+               #........####........#
+              #GGGGGGGGGGGGGGGGGGGGGG#
+              #..GGG@gGG....GGG@gGG..#
+             J...GG@gGGG....GG@gGGG...J
+            JJ...GGGGGGG....GGGGGGG...JJ
+           JJJ.J..GGGGG......GGGGG..J.JJJ
+          JJJJJJj........yy........jJJJJJJ
+         JJJJJJJJj......yyyy......jJJJJJJJJ
+         JJJJJJJJJjjjj...yy...jjjjJJJJJJJJJ
+         JJJJJJJJzJJjjj......jjjJJzJJJJJJJJ
+         zzzzzz JJJJJRjj....jjJJJJJJ zzzzzz
+         WWW WW  JjjjJJjj..jRJJjjjJ  WW WWW
+                  JJJJJRjjjjJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W      ####      W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+               ..GGG@gGG....GGG@gGG..
+              ...GG@gGGG....GG@gGGG...
+              ...GGGGGGG....GGGGGGG...
+             J.J..GGGGG......GGGGG..J.J
+            JJJJj.......yyyy.......jJJJJ
+          JJJJJJJj......yRRy......jJJJJJJJ
+          JJJJJJJJjjjj...yy...jjjjJJJJJJJJ
+          JJJJJJJzJJjjj......jjjJJzJJJJJJJ
+          JJJJJJJJJJJJRj....jjJJJJJJJJJJJJ
+          zzzzzzJJJJJJJjj..jjRJJJJJJzzzzzz
+          WW  WW JJJJJJJRjjjJJJJJJJ WW  WW
+                  jjjJJJJzJJJJJjjj
+                   JJJJJJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy
+---
+
+
+
+            .                         ..
+            ...                      ...
+             ...                    ...
+             ....W     ######     W....
+              .WWWWW#####WW#####WWWWW.
+              WWWW######W##W######WWWW
+              WWW#.....######.....#WWW
+                ........####........
+               GGGGGGGGGGGGGGGGGGGGGG
+              #..GGG@gGG....GGG@gGG..#
+              ...GG@gGGG....GG@gGGG...
+             J...GGGGGGG....GGGGGGG...J
+            JJ.J..GGGGG......GGGGG..J.JJ
+           JJJJJj........yy........jJJJJJ
+          JJJJJJJj......yyyy......jJJJJJJJ
+          JJJJJJJJjjjj...yy...jjjjJJJJJJJJ
+          JJJJJJJzJJjjj......jjjJJzJJJJJJJ
+          zzzzzJJJJJJJjj....jjJJJJJJzzzzzz
+          WWWWWWJJJJJRJjj..jjJJJJJJJWWWWWW
+               W JjjjJJJjjjjRJJjjjJ W    W
+                   JJJJRJzJJJJJJJ
+                     JJJJzJJJJJ
+                   yyy        yyy

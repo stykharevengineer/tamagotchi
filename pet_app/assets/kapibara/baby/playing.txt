@@ -1,55 +1,215 @@
 
 
 
-               %%
-          #####%%#
-        ############
-       ####^#########
-      %%################
-      %%#################
-    O  ====##############
-          ==############
-           ##=##==##=##
-           %% %%  %% %%
+
+
+
+                                      P P
+             L                        PPP
+            OOO  cc                    P
+            OOO  css
+             hhhhhcs         P P
+         hhhhcccccccc        PPP
+       ssscccDDDccccchhhhhhhh P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccsss
+                 ssssccccccccccsssss
+                  ssssssssssssss sss
+                  sss sss    sss sss
+                  kkk kkk    kkk kkk
 ---
 
 
-               %%
-          #####%%#
-        ############
-       ####^#########
-      %%################
-      %%#################
-  O    ====##############
-          ==############
-           ##=##==##=##
-          %%   %%%%   %%
+
+
+
+             L                        P P
+            OOO                       PPP
+            OOO  cc                    P
+                 css
+             hhhhhcs         P P
+         hhhhcccccccc        PPP
+       ssscccDDDccccchhhhhhhh P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccsss
+                 ssssccccccccccssss
+                 ssssssssssssssssss
+                 css   sss    sssss
+                 kkk   kkk    kkkkk
 
 ---
 
 
 
-               %%
-          #####%%#
-        ############
-       ####^#########
-      %%################
-      %%#################
- O     ====##############
-          ==############
-           ##=##==##=##
-           %% %%  %% %%
+             L
+            OOO                       P P
+            OOO  cc                   PPP
+                 css                   P
+                 ccs
+             hhhhhc          P P
+         hhhhcccccccc        PPP
+       ssscccDDDccccchhhhhhhh P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccsss
+                cssssccccccccccssss
+                cssssssssssssssssss
+                ccs    sss    sssss
+                kkk    kkk    kkkkk
+
+
 ---
 
 
-               %%
-          #####%%#
-        ############
-       ####^#########
-      %%################
-      %%#################
-  O    ====##############
-          ==############
-           ##=##==##=##
-          %%   %%%%   %%
+
+                                      P P
+                                      PPP
+             L                         P
+            OOO
+            OOO  cc          P P
+                 css         PPP
+             hhhhhcs          P
+         hhhhcccccccc
+       ssscccDDDccccchhhhhhhh
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccsss
+                 ssssccccccccccssss
+                 ssssssssssssssssss
+                 css  sss     sssss
+                 kkk  kkk     kkkkk
+
+---
+
+
+
+
+
+
+                             P P
+             L               PPP
+            OOO  cc           P
+            OOO  css
+             hhhhhcs                  P P
+         hhhhcccccccc                 PPP
+       ssscccDDDccccchhhhhhhh          P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccsss
+                 ssssccccccccccsssss
+                  ssssssssssssss sss
+                  sss sss    sss sss
+                  kkk kkk    kkk kkk
+---
+
+
+
+
+
+             L               P P
+            OOO              PPP
+            OOO  cc           P
+                 css
+             hhhhhcs                  P P
+         hhhhcccccccc                 PPP
+       ssscccDDDccccchhhhhhhh          P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccssss
+                 ssssccccccccccssssss
+                  ssssssssssssss  sss
+                   sssss    sss   sss
+                   kkkkk    kkk   kkk
+
+---
+
+
+
+             L
+            OOO              P P
+            OOO  cc          PPP
+                 css          P
+                 ccs
+             hhhhhc                   P P
+         hhhhcccccccc                 PPP
+       ssscccDDDccccchhhhhhhh          P
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccssss
+                 ssssccccccccccssssss
+                  ssssssssssssss  sss
+                   ssss     sss   sss
+                   kkkk     kkk   kkk
+
+
+---
+
+
+
+                             P P
+                             PPP
+             L                P
+            OOO
+            OOO  cc                   P P
+                 css                  PPP
+             hhhhhcs                   P
+         hhhhcccccccc
+       ssscccDDDccccchhhhhhhh
+      skkscccDcDcccccccccccchhhh
+      ssssscccccccccccccccccccccch
+      ssssscccccccccccccccccccccccc
+      ssssscccPPccccccccccccccccccc
+      sssskccccccccccccccccccccccccc
+      kkkksccccccccccccccccccccccccc
+       ssssccccccssscccccccccccccccc
+        sssssssssssscccccccccccccccc
+                sccccccccccccccccssss
+                 ssssccccccccccssssss
+                  ssssssssssssss  sss
+                   sssss    sss   sss
+                   kkkkk    kkk   kkk
 

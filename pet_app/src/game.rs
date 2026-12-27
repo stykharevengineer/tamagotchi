@@ -3,7 +3,7 @@ use ratatui::crossterm::event::KeyCode;
 
 use crate::art::Scene;
 
-const ACTION_FRAMES: usize = 6;
+const ACTION_FRAMES: usize = 16;
 
 pub struct Game {
     pub pet: Pet,
@@ -44,6 +44,13 @@ impl Game {
         match self.action {
             Some(action) if !self.pet.is_dead() => action,
             _ => Scene::Idle(self.pet.look()),
+        }
+    }
+
+    pub fn step(&self, frame: usize) -> usize {
+        match self.action {
+            Some(_) => ACTION_FRAMES - self.action_frames,
+            None => frame,
         }
     }
 
@@ -93,5 +100,18 @@ mod tests {
 
         assert_eq!(game.pet.stats.hunger, 25);
         assert_eq!(game.scene(), Scene::Eating);
+    }
+
+    #[test]
+    fn action_starts_from_its_first_frame() {
+        let mut game = Game::new(Pet::new("Miša", Species::Capybara));
+        assert_eq!(game.step(5), 5);
+
+        game.pet.stats.hunger = 50;
+        game.handle_key(KeyCode::Char('w'));
+        assert_eq!(game.step(5), 0);
+
+        game.next_frame();
+        assert_eq!(game.step(6), 1);
     }
 }

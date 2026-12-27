@@ -25,7 +25,7 @@ pub fn draw(frame: &mut Frame, area: Rect, game: &Game, art: &Art, step: usize) 
         pet.species.name(),
         stage_name(pet.stage())
     );
-    let image = art.picture(pet.species, pet.stage(), game.scene(), step);
+    let image = art.picture(pet.species, pet.stage(), game.scene(), game.step(step));
     picture::draw(frame, left, title, image);
     draw_stats(frame, right, &pet.stats);
 

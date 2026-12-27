@@ -22,7 +22,7 @@ use art::Art;
 
 const SAVE_FILE: &str = "pet.json";
 const ART_FOLDER: &str = concat!(env!("CARGO_MANIFEST_DIR"), "/assets");
-const FRAME_TIME: Duration = Duration::from_millis(400);
+const FRAME_TIME: Duration = Duration::from_millis(200);
 const GAME_MINUTE: Duration = Duration::from_secs(1);
 
 #[tokio::main]

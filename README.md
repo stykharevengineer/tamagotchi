@@ -31,12 +31,13 @@ Kým je vypnutý, čas plynie normálne. Stav sa ukladá do súboru `pet.json`.
 
 - `pet_core`: knižnica s logikou zvieratka a jednotkovými testami
 - `pet_app`: spustiteľná aplikácia, ktorá knižnicu používa
-- `pet_app/assets`: obrázky zvieratka v textových súboroch, snímky animácie
-  oddeľuje riadok `---`
+- `pet_app/assets`: pixelové obrázky zvieratiek v textových súboroch, jeden znak
+  je jeden pixel a snímky animácie oddeľuje riadok `---`
 
 ## Preklad a spustenie
 
 Potrebný je Rust 1.90 alebo novší (<https://rustup.rs>).
+Terminál musí podporovať 256 farieb, vo Windowse odporúčam Windows Terminal.
 
 ```sh
 cargo build
